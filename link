@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stuff Be Gone | Link Hub</title>
+  <meta name="description" content="All my shops in one place. Quick links to Teepublic, Etsy, Redbubble, and more." />
+  <meta property="og:title" content="Stuff Be Gone | Link Hub" />
+  <meta property="og:description" content="All my shops in one place. Quick links to Teepublic, Etsy, Redbubble, and more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="Stuffbegone.png" />
+  <meta name="theme-color" content="#111827" />
+  <style>
+    body{font-family:sans-serif; text-align:center; background-color:#f9f9f9; color:#333;}
+    header{margin:20px 0;}
+    header img{max-width:200px; height:auto;}
+    h1{margin-top:10px;}
+    ul{list-style:none; padding:0;}
+    li{margin:10px 0;}
+    a{text-decoration:none; color:#0073e6; font-weight:bold;}
+    a:hover{text-decoration:underline;}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Stuffbegone.png" alt="Stuff Be Gone Logo" />
+    <h1>Stuff Be Gone</h1>
+    <p>All my shops in one place</p>
+  </header>
+  <ul>
+    <li><a href="https://www.teepublic.com/user/stuffbegone" target="_blank">Teepublic</a></li>
+    <li><a href="https://www.etsy.com/shop/StuffBeGoneDesigns" target="_blank">Etsy Shop</a></li>
+    <li><a href="https://www.redbubble.com/people/StuffBGone/shop?asc=u" target="_blank">Redbubble</a></li>
+  </ul>
+  <h2>Follow Me</h2>
+  <ul>
+    <li><a href="https://www.instagram.com/stuffbgone/" target="_blank">Instagram</a></li>
+    <li><a href="https://www.pinterest.com/stufsfbgone/" target="_blank">Pinterest</a></li>
+    <li><a href="https://tiktok.com/@yourbrand" target="_blank">TikTok</a></li>
+    <li><a href="https://youtube.com/@yourbrand" target="_blank">YouTube</a></li>
+    <li><a href="https://facebook.com/yourbrand" target="_blank">Facebook</a></li>
